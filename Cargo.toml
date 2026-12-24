@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/gsipa-core",
+    "crates/gsfc",
+    "crates/gsipa",
+    "crates/dtvrf",
+    "crates/benchmarks",
+]
+
+[workspace.dependencies]
+ark-bls12-381 = "0.4"
+ark-ff = "0.4"
+ark-ec = "0.4"
+ark-serialize = "0.4"
+ark-std = "0.4"
+rand = "0.8"
+rayon = "=1.8"
+rayon-core = "=1.12"
+sha2 = "0.10"
+sha3 = "0.10"
+criterion = "0.5"
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT"

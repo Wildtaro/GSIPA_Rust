@@ -1,0 +1,10 @@
+dataset,field,bytes
+table3,commit_bytes,48
+table3,opening_bytes,48
+table3,ipa_commit_bytes,144
+table3,statement_bytes,192
+table3,proof_bytes,144
+table4,partial_proof_bytes,96
+table4,output_bytes,576
+table4,proof_bytes,976
+table4,combined_bytes,1552

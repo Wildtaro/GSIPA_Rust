@@ -1,0 +1,28 @@
+[package]
+name = "benchmarks"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+gsipa-core = { path = "../gsipa-core" }
+gsfc = { path = "../gsfc" }
+gsipa = { path = "../gsipa" }
+ark-ff.workspace = true
+rand.workspace = true
+ark-serialize.workspace = true
+dtvrf = { path = "../dtvrf" }
+
+[dev-dependencies]
+criterion.workspace = true
+
+[[bench]]
+name = "gsfc_bench"
+harness = false
+
+[[bench]]
+name = "gsipa_bench"
+harness = false
+
+[[bench]]
+name = "dtvrf_bench"
+harness = false
