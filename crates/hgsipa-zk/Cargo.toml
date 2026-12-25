@@ -1,0 +1,11 @@
+[package]
+name = "hgsipa-zk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+hgsipa-core = { path = "../hgsipa-core" }
+ark-ec.workspace = true
+ark-serialize.workspace = true
+rand.workspace = true

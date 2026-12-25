@@ -1,0 +1,20 @@
+输出目录 /tmp/hgsipa-work-1224/serial-aggregate
+参数 {"aggregate_q": 16, "capacity": 256, "folds": "1x1,1x2,2x1,2x2,2x4,4x2,3x3,4x8,8x4", "jobs": 1, "modes": "aggregate", "rows": "1,2,4,8,16", "runs": 10, "seed": 520012, "sizes": "4,8,16,32,64,128", "slack": 2, "warmup": 3}
+$ rustc --version
+rustc 1.97.1 (8bab26f4f 2026-07-14)
+$ cargo --version
+cargo 1.97.1 (c980f4866 2026-06-30)
+$ cargo build --locked --release --offline -p benchmarks --bin benchmarks --message-format=json-render-diagnostics
+    Finished `release` profile [optimized] target(s) in 0.04s
+$ /tmp/hgsipa-run-target/release/benchmarks aggregate 256 16 16 520016 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks aggregate 256 16 8 520015 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks aggregate 256 16 4 520014 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks aggregate 256 16 2 520013 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks aggregate 256 16 1 520012 10 3
+[1/5] aggregate N=256 q=16 L=16 seed=520016
+[2/5] aggregate N=256 q=16 L=8 seed=520015
+[3/5] aggregate N=256 q=16 L=4 seed=520014
+[4/5] aggregate N=256 q=16 L=2 seed=520013
+[5/5] aggregate N=256 q=16 L=1 seed=520012
+5 组，50 条记录，核对既有统计表 False，生成 SVG False
+通过 5 组、50 次验证，标记 7 个离群指标，全部样本保留。

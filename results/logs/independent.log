@@ -1,0 +1,18 @@
+results PASS 35 groups 350 trials 74 flags in 59 trials {'full_ns': 27, 'prove_ns': 19, 'verify_ns': 28}
+results/supplement/aggregate PASS 5 groups 50 trials 7 flags in 6 trials {'full_ns': 2, 'prove_ns': 2, 'verify_ns': 3}
+     aggregate 256 16 1 520012 online median ms 9.069145 serial 9.006821
+     aggregate 256 16 2 520013 online median ms 9.675411 serial 9.645153
+     aggregate 256 16 4 520014 online median ms 10.187630 serial 10.144220
+     aggregate 256 16 8 520015 online median ms 19.781001 serial 10.737730
+     aggregate 256 16 16 520016 online median ms 11.877702 serial 11.890052
+results/supplement/capacity PASS 2 groups 20 trials 3 flags in 3 trials {'full_ns': 1, 'prove_ns': 2}
+results/supplement/fold PASS 2 groups 20 trials 5 flags in 5 trials {'full_ns': 1, 'prove_ns': 1, 'verify_ns': 3}
+     fold 47 8 4 520024 online median ms 17.410252 serial 17.376563
+     fold 47 4 8 520025 online median ms 17.626895 serial 17.386607
+results/supplement/masked PASS 2 groups 20 trials 5 flags in 4 trials {'full_ns': 3, 'prove_ns': 2}
+     masked 256 16 1 520008 online median ms 12.779643 serial 8.938480
+     masked 256 32 1 520009 online median ms 9.222445 serial 8.989963
+results/supplement/masked_fold PASS 2 groups 20 trials 3 flags in 3 trials {'full_ns': 2, 'verify_ns': 1}
+     masked_fold 47 8 4 520033 online median ms 17.480486 serial 17.370510
+     masked_fold 47 4 8 520034 online median ms 17.485507 serial 17.365094
+PASS. 350 main and 130 supplemental records checked independently.

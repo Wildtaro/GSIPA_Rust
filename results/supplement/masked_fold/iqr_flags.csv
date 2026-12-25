@@ -1,0 +1,4 @@
+mode,n,q,l,seed,trial,metric,value_ns,lower_ns,upper_ns
+masked_fold,47,8,4,520033,8,verify_ns,17646989,17198570.375,17577315.375
+masked_fold,47,8,4,520033,5,full_ns,438961494,432468698.500,437599570.500
+masked_fold,47,4,8,520034,4,full_ns,592632803,583621358.875,589267431.875

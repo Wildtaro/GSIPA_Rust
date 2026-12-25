@@ -1,0 +1,30 @@
+输出目录 /tmp/hgsipa-work-1224/recheck-aggregate
+参数 {"aggregate_q": 16, "capacity": 256, "folds": "1x1,1x2,2x1,2x2,2x4,4x2,3x3,4x8,8x4", "jobs": 1, "modes": "aggregate", "rows": "1,2,4,8,16", "runs": 10, "seed": 520012, "sizes": "4,8,16,32,64,128", "slack": 2, "warmup": 3}
+审查输入 /home/wildtaro/patric/GSIPA_Achieve/hgsipa/results/supplement/aggregate
+5 组，50 条记录，核对既有统计表 True，生成 SVG False
+通过 5 组、50 次验证，标记 7 个离群指标，全部样本保留。
+summary.csv、iqr_flags.csv 均与逐次记录重算结果一致。
+输出目录 /tmp/hgsipa-work-1224/recheck-masked
+参数 {"aggregate_q": 16, "capacity": 256, "folds": "1x1,1x2,2x1,2x2,2x4,4x2,3x3,4x8,8x4", "jobs": 1, "modes": "masked", "rows": "1,2,4,8,16", "runs": 10, "seed": 520008, "sizes": "16,32", "slack": 2, "warmup": 3}
+审查输入 /home/wildtaro/patric/GSIPA_Achieve/hgsipa/results/supplement/masked
+2 组，20 条记录，核对既有统计表 True，生成 SVG False
+通过 2 组、20 次验证，标记 5 个离群指标，全部样本保留。
+summary.csv、iqr_flags.csv 均与逐次记录重算结果一致。
+输出目录 /tmp/hgsipa-work-1224/recheck-fold
+参数 {"aggregate_q": 16, "capacity": 256, "folds": "4x8,8x4", "jobs": 1, "modes": "fold", "rows": "1,2,4,8,16", "runs": 10, "seed": 520024, "sizes": "4,8,16,32,64,128", "slack": 2, "warmup": 3}
+审查输入 /home/wildtaro/patric/GSIPA_Achieve/hgsipa/results/supplement/fold
+2 组，20 条记录，核对既有统计表 True，生成 SVG False
+通过 2 组、20 次验证，标记 5 个离群指标，全部样本保留。
+summary.csv、iqr_flags.csv 均与逐次记录重算结果一致。
+输出目录 /tmp/hgsipa-work-1224/recheck-masked_fold
+参数 {"aggregate_q": 16, "capacity": 256, "folds": "4x8,8x4", "jobs": 1, "modes": "masked_fold", "rows": "1,2,4,8,16", "runs": 10, "seed": 520033, "sizes": "4,8,16,32,64,128", "slack": 2, "warmup": 3}
+审查输入 /home/wildtaro/patric/GSIPA_Achieve/hgsipa/results/supplement/masked_fold
+2 组，20 条记录，核对既有统计表 True，生成 SVG False
+通过 2 组、20 次验证，标记 3 个离群指标，全部样本保留。
+summary.csv、iqr_flags.csv 均与逐次记录重算结果一致。
+输出目录 /tmp/hgsipa-work-1224/recheck-capacity
+参数 {"aggregate_q": 16, "capacity": 256, "folds": "1x2,2x2", "jobs": 1, "modes": "masked_fold", "rows": "1,2,4,8,16", "runs": 10, "seed": 520035, "sizes": "4,8,16,32,64,128", "slack": 4, "warmup": 3}
+审查输入 /home/wildtaro/patric/GSIPA_Achieve/hgsipa/results/supplement/capacity
+2 组，20 条记录，核对既有统计表 True，生成 SVG False
+通过 2 组、20 次验证，标记 3 个离群指标，全部样本保留。
+summary.csv、iqr_flags.csv 均与逐次记录重算结果一致。

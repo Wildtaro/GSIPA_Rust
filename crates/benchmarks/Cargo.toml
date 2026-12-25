@@ -2,27 +2,12 @@
 name = "benchmarks"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
-gsipa-core = { path = "../gsipa-core" }
-gsfc = { path = "../gsfc" }
-gsipa = { path = "../gsipa" }
-ark-ff.workspace = true
-rand.workspace = true
+hgsipa-core = { path = "../hgsipa-core" }
+hgsipa-zk = { path = "../hgsipa-zk" }
+hgsipa-agg = { path = "../hgsipa-agg" }
+hgsipa-fold = { path = "../hgsipa-fold" }
 ark-serialize.workspace = true
-dtvrf = { path = "../dtvrf" }
-
-[dev-dependencies]
-criterion.workspace = true
-
-[[bench]]
-name = "gsfc_bench"
-harness = false
-
-[[bench]]
-name = "gsipa_bench"
-harness = false
-
-[[bench]]
-name = "dtvrf_bench"
-harness = false
+rand.workspace = true

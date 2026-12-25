@@ -1,0 +1,14 @@
+[package]
+name = "hgsipa-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ark-bls12-381.workspace = true
+ark-ff.workspace = true
+ark-ec.workspace = true
+ark-serialize.workspace = true
+ark-std.workspace = true
+rand.workspace = true
+sha3.workspace = true

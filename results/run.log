@@ -1,0 +1,80 @@
+输出目录 /tmp/hgsipa-work-1224/full
+参数 {"aggregate_q": 16, "capacity": 256, "folds": "1x1,1x2,2x1,2x2,2x4,4x2,3x3,4x8,8x4", "jobs": 8, "modes": "single,masked,aggregate,fold,masked_fold", "rows": "1,2,4,8,16", "runs": 10, "seed": 520000, "sizes": "4,8,16,32,64,128", "slack": 2, "warmup": 3}
+$ rustc --version
+rustc 1.97.1 (8bab26f4f 2026-07-14)
+$ cargo --version
+cargo 1.97.1 (c980f4866 2026-06-30)
+$ cargo build --locked --release --offline -p benchmarks --bin benchmarks --message-format=json-render-diagnostics
+    Finished `release` profile [optimized] target(s) in 0.04s
+$ /tmp/hgsipa-run-target/release/benchmarks single 256 128 1 520005 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked 256 128 1 520011 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks single 256 64 1 520004 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked 256 64 1 520010 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks aggregate 256 16 16 520016 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks aggregate 256 16 8 520015 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks single 256 32 1 520003 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked 256 32 1 520009 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks aggregate 256 16 4 520014 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks aggregate 256 16 2 520013 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks fold 47 8 4 520024 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks fold 47 4 8 520025 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 47 8 4 520033 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 47 4 8 520034 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks single 256 16 1 520002 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked 256 16 1 520008 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks aggregate 256 16 1 520012 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks single 256 8 1 520001 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked 256 8 1 520007 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks fold 18 3 3 520023 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 18 3 3 520032 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks fold 17 4 2 520021 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks fold 17 2 4 520022 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 17 4 2 520030 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 17 2 4 520031 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks single 256 4 1 520000 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked 256 4 1 520006 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks fold 11 2 2 520020 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 11 2 2 520029 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks fold 8 2 1 520018 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks fold 8 1 2 520019 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 8 2 1 520027 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 8 1 2 520028 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks fold 6 1 1 520017 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 6 1 1 520026 10 3
+[1/35] single N=256 q=32 L=1 seed=520003
+[2/35] masked N=256 q=32 L=1 seed=520009
+[3/35] aggregate N=256 q=16 L=2 seed=520013
+[4/35] aggregate N=256 q=16 L=8 seed=520015
+[5/35] aggregate N=256 q=16 L=4 seed=520014
+[6/35] fold N=47 q=8 L=4 seed=520024
+[7/35] masked_fold N=47 q=8 L=4 seed=520033
+[8/35] fold N=47 q=4 L=8 seed=520025
+[9/35] single N=256 q=16 L=1 seed=520002
+[10/35] masked N=256 q=16 L=1 seed=520008
+[11/35] single N=256 q=64 L=1 seed=520004
+[12/35] aggregate N=256 q=16 L=16 seed=520016
+[13/35] masked N=256 q=64 L=1 seed=520010
+[14/35] masked_fold N=47 q=4 L=8 seed=520034
+[15/35] aggregate N=256 q=16 L=1 seed=520012
+[16/35] single N=256 q=8 L=1 seed=520001
+[17/35] masked N=256 q=8 L=1 seed=520007
+[18/35] fold N=17 q=4 L=2 seed=520021
+[19/35] fold N=18 q=3 L=3 seed=520023
+[20/35] masked_fold N=18 q=3 L=3 seed=520032
+[21/35] single N=256 q=4 L=1 seed=520000
+[22/35] masked N=256 q=4 L=1 seed=520006
+[23/35] masked_fold N=17 q=4 L=2 seed=520030
+[24/35] fold N=17 q=2 L=4 seed=520022
+[25/35] fold N=8 q=2 L=1 seed=520018
+[26/35] fold N=11 q=2 L=2 seed=520020
+[27/35] masked_fold N=8 q=2 L=1 seed=520027
+[28/35] fold N=8 q=1 L=2 seed=520019
+[29/35] fold N=6 q=1 L=1 seed=520017
+[30/35] masked_fold N=11 q=2 L=2 seed=520029
+[31/35] masked_fold N=6 q=1 L=1 seed=520026
+[32/35] masked_fold N=17 q=2 L=4 seed=520031
+[33/35] masked_fold N=8 q=1 L=2 seed=520028
+[34/35] single N=256 q=128 L=1 seed=520005
+[35/35] masked N=256 q=128 L=1 seed=520011
+35 组，350 条记录，核对既有统计表 False，生成 SVG True
+通过 35 组、350 次验证，标记 74 个离群指标，全部样本保留。

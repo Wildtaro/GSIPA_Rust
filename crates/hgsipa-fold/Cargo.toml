@@ -1,0 +1,10 @@
+[package]
+name = "hgsipa-fold"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+hgsipa-core = { path = "../hgsipa-core" }
+ark-serialize.workspace = true
+rand.workspace = true

@@ -1,0 +1,80 @@
+输出目录 /tmp/hgsipa-work-1224/test
+参数 {}
+$ rustc --version
+rustc 1.97.1 (8bab26f4f 2026-07-14)
+$ cargo --version
+cargo 1.97.1 (c980f4866 2026-06-30)
+$ cargo test --locked --release --offline --workspace --all-targets
+   Compiling hgsipa-core v0.1.0 (/home/wildtaro/patric/GSIPA_Achieve/hgsipa/crates/hgsipa-core)
+   Compiling hgsipa-zk v0.1.0 (/home/wildtaro/patric/GSIPA_Achieve/hgsipa/crates/hgsipa-zk)
+   Compiling hgsipa-fold v0.1.0 (/home/wildtaro/patric/GSIPA_Achieve/hgsipa/crates/hgsipa-fold)
+   Compiling hgsipa-agg v0.1.0 (/home/wildtaro/patric/GSIPA_Achieve/hgsipa/crates/hgsipa-agg)
+   Compiling benchmarks v0.1.0 (/home/wildtaro/patric/GSIPA_Achieve/hgsipa/crates/benchmarks)
+    Finished `release` profile [optimized] target(s) in 2.63s
+     Running unittests src/lib.rs (/tmp/hgsipa-run-target/release/deps/benchmarks-e00cc1039858a2d6)
+     Running unittests src/main.rs (/tmp/hgsipa-run-target/release/deps/benchmarks-dd82a846d94a0893)
+     Running unittests src/lib.rs (/tmp/hgsipa-run-target/release/deps/hgsipa_agg-cedd678816d2a89f)
+     Running unittests src/lib.rs (/tmp/hgsipa-run-target/release/deps/hgsipa_core-c2575a493dd602e6)
+     Running unittests src/lib.rs (/tmp/hgsipa-run-target/release/deps/hgsipa_fold-dea5d521573ef0d0)
+     Running unittests src/lib.rs (/tmp/hgsipa-run-target/release/deps/hgsipa_zk-5464a3c8b97c80c0)
+
+running 1 test
+test tests::all_modes_output_validated_trials ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.16s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 1 test
+test simulator::honest_aggregate_and_appendix_roundtrips ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.23s
+
+
+running 10 tests
+test message::tests::example_tag_indices ... ok
+test message::tests::shape_contract ... ok
+test transcript::tests::independent_known_answers ... ok
+test crs::tests::capacity_bounds ... ok
+test crs::tests::public_power_ranges ... ok
+test crs::tests::setup_and_simulation_share_the_same_canonical_public_encoding ... ok
+test message::tests::parallel_preprocessing_preserves_public_rows ... ok
+test message::tests::canonical_digest_uses_all_ordered_fields ... ok
+test message::tests::ordinary_and_masked_coordinates ... ok
+test message::tests::fold_accepts_30_rows_and_562_tag_positions ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.82s
+
+
+running 4 tests
+test tests::supplied_dimensions_must_match_the_accepted_rows ... ok
+test tests::fold_preimages_follow_32e_32f_32j ... ok
+test tests::fold_grid_minimum_and_extra_capacity ... ok
+test tests::masked_fold_grid_minimum_and_extra_capacity ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.23s
+
+
+running 2 tests
+test simulator::statement_dimensions_and_modes ... ok
+test simulator::honest_single_masked_and_appendix_roundtrips ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.21s
+$ /usr/bin/python3 -B -m unittest discover -s scripts -v
+test_dry_run_and_output_protection (test_analysis.EntryTests) ... ok
+test_sampler_and_archive (test_analysis.EntryTests) ... ok
+test_bad_shape_or_manifest (test_analysis.GridTests) ... ok
+test_custom_order_and_boundary (test_analysis.GridTests) ... ok
+test_default_plan (test_analysis.GridTests) ... ok
+test_coverage (test_analysis.RecordTests) ... ok
+test_no_trimming (test_analysis.RecordTests) ... ok
+test_reject_malformed_values (test_analysis.RecordTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.064s
+
+OK

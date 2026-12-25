@@ -1,0 +1,14 @@
+输出目录 /tmp/hgsipa-work-1224/legacy-grid
+参数 {"aggregate_q": 16, "capacity": 256, "folds": "1x2,2x2", "jobs": 1, "modes": "masked_fold", "rows": "1,2,4,8,16", "runs": 10, "seed": 520035, "sizes": "4,8,16,32,64,128", "slack": 4, "warmup": 3}
+$ rustc --version
+rustc 1.97.1 (8bab26f4f 2026-07-14)
+$ cargo --version
+cargo 1.97.1 (c980f4866 2026-06-30)
+$ cargo build --locked --release --offline -p benchmarks --bin benchmarks --message-format=json-render-diagnostics
+    Finished `release` profile [optimized] target(s) in 0.04s
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 13 2 2 520036 10 3
+$ /tmp/hgsipa-run-target/release/benchmarks masked_fold 10 2 1 520035 10 3
+[1/2] masked_fold N=13 q=2 L=2 seed=520036
+[2/2] masked_fold N=10 q=2 L=1 seed=520035
+2 组，20 条记录，核对既有统计表 False，生成 SVG False
+通过 2 组、20 次验证，标记 3 个离群指标，全部样本保留。

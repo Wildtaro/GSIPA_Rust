@@ -1,4 +1,0 @@
-q,runs,setup_paper_ms,setup_mean_ms,msg_single_paper_ms,msg_single_mean_ms,msg_vector_mean_ms,commit_paper_ms,commit_mean_ms,open_paper_ms,open_mean_ms,prepare_b_mean_ms,verify_prepared_paper_ms,verify_prepared_mean_ms,verify_full_mean_ms,prove_paper_ms,prove_mean_ms,verify_ipa_paper_ms,verify_ipa_mean_ms
-128,20,236.05,265.202032,6.86,32.1093,4152.024879,0.30495,0.379429,14.73,61.200605,19.14749,7.57,4.834418,23.430985,29.55,93.600926,4.01,7.751736
-512,20,941.26,1095.215372,25.83,135.19742,65418.169433,0.64368,0.75982,107.02,472.399514,58.249658,16.75,4.683638,62.96474,264.38,549.180591,3.94,8.076575
-1024,20,1880.0,2216.177368,50.63,254.30526,261396.104185,1.1,1.263054,351.12,1551.256917,97.240841,25.83,4.675178,103.249699,946.2,1676.930133,3.9,7.793199
